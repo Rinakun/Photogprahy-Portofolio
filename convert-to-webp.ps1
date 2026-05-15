@@ -48,7 +48,7 @@ foreach ($img in $images) {
     $outputFile = Join-Path $outputFolder ($img.BaseName + ".webp")
 
     # Konversi: hapus EXIF, resize max 2000px, quality 80
-    & magick $img.FullName -strip -quality $quality -resize "2000x2000>" $outputFile
+    & magick $img.FullName -auto-orient -strip -quality $quality -resize "2000x2000>" $outputFile
 
     if (Test-Path $outputFile) {
         $origKB   = [math]::Round($img.Length / 1KB, 0)
