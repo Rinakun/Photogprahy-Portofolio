@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>naku.photography — Capturing Moments, Creating Stories</title>
+  <meta name="description"
+    content="naku.photography — Professional photography portfolio specializing in portrait, landscape, wedding, and street photography. Based in Indonesia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">naku<span>.</span>photography</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image:url('assets/images/hero_bg.png')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Photography Portfolio</p>
+      <h1 class="hero-title reveal">
+        <span>Capturing</span>
+        <em>Moments,</em>
+        <span>Creating Stories</span>
+      </h1>
+      <p class="hero-sub reveal">Every frame tells a story. Every story deserves to be told beautifully.</p>
+      <div class="hero-cta reveal">
+        <a href="#gallery" class="btn-primary" id="hero-view-work">View My Work</a>
+        <a href="#contact" class="btn-ghost" id="hero-contact">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-num" data-target="300">0</span><span class="stat-suffix">+</span>
+      <p>Projects Completed</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="5">0</span><span class="stat-suffix">+</span>
+      <p>Years Experience</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="150">0</span><span class="stat-suffix">+</span>
+      <p>Happy Clients</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="12">0</span><span class="stat-suffix"></span>
+      <p>Awards Won</p>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left">
+          <div class="about-img-frame">
+            <img src="assets/images/Kadiv pdk.jpg" alt="Photographer — naku.photography" loading="lazy" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-year">Since</span>
+            <span class="badge-num">2019</span>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title">The Eye Behind <em>the Lens</em></h2>
+          <p class="about-desc">Halo! Saya adalah fotografer profesional yang berbasis di Indonesia dengan passion
+            mendalam terhadap seni visual. Melalui brand <strong>naku.photography</strong>, saya mengabadikan setiap
+            momen dengan kejujuran, keindahan, dan cerita yang autentik.</p>
+          <p class="about-desc">Spesialisasi saya mencakup portrait, wedding, landscape, dan street photography — selalu
+            dengan pendekatan yang personal dan penuh dedikasi untuk setiap klien.</p>
+          <div class="about-tags">
+            <span>Portrait</span>
+            <span>Wedding</span>
+            <span>Landscape</span>
+            <span>Street</span>
+            <span>Architecture</span>
+            <span>Editorial</span>
+          </div>
+          <a href="#contact" class="btn-primary" id="about-contact-btn">Work With Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-title">Selected <em>Works</em></h2>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar reveal" id="filterBar">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="portrait" id="filter-portrait">Graduation</button>
+        <button class="filter-btn" data-filter="landscape" id="filter-landscape">Landscape</button>
+        <button class="filter-btn" data-filter="wedding" id="filter-wedding">Wedding</button>
+        <button class="filter-btn" data-filter="street" id="filter-street">Street</button>
+        <button class="filter-btn" data-filter="nature" id="filter-nature">Nature</button>
+        <button class="filter-btn" data-filter="architecture" id="filter-architecture">Architecture</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_0002.JPG" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_0002.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_9989.JPG" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_9989.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_0008.JPG" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_0008.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_0011.JPG" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_0011.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_5688.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_5688.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_5780.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_5780.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_5789.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_5789.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_5834.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_5834" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_4835.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_4835.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_4837.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_4837.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_4854.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_4854.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_3588.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_3588.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_3591.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_3591.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_3487.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_3487.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_9079.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_9079.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_4824.JPG" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_4824.JPG" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_1002.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_1002.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_0561.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_0561.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_2648.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_2648.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_2755.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_2755.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_2716.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_2716.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item portrait reveal" data-category="portrait">
+          <img src="assets/images/IMG_2775.jpg" alt="Graduation Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Moment<h3>
+                  <p>Graduation</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_2775.jpg" data-title="Golden Hour Portrait"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item landscape reveal" data-category="landscape">
+          <img src="assets/images/gallery_landscape_1.png" alt="Landscape Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Alpine Reflection</h3>
+              <p>Landscape</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/gallery_landscape_1.png" data-title="Alpine Reflection"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item landscape reveal" data-category="landscape">
+          <img src="assets/images/PANO_20260427_113904.jpg" alt="Landscape Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Alpine Reflection</h3>
+              <p>Landscape</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/PANO_20260427_113904" data-title="Alpine Reflection"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item landscape reveal" data-category="landscape">
+          <img src="assets/images/IMG_20250621_073120.jpg" alt="Landscape Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Alpine Reflection</h3>
+              <p>Landscape</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_20250621_073120.jpg" data-title="Alpine Reflection"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item landscape reveal" data-category="landscape">
+          <img src="assets/images/IMG_20250726_062249.jpg" alt="Landscape Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Alpine Reflection</h3>
+              <p>Landscape</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_20250726_062249" data-title="Alpine Reflection"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item landscape reveal" data-category="landscape">
+          <img src="assets/images/IMG_20250726_061509.jpg" alt="Landscape Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Alpine Reflection</h3>
+              <p>Landscape</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/img.jpg" data-title="Alpine Reflection"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item street reveal" data-category="street">
+          <img src="assets/images/gallery_street_1.png" alt="Street Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Rainy Night</h3>
+              <p>Street</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/gallery_street_1.png" data-title="Rainy Night"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item wedding reveal" data-category="wedding">
+          <img src="assets/images/gallery_wedding_1.png" alt="Wedding Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Forever Begins</h3>
+              <p>Wedding</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/gallery_wedding_1.png" data-title="Forever Begins"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item wedding reveal" data-category="wedding">
+          <img src="assets/images/IMG_8929-2.jpg" alt="Wedding Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Forever Begins</h3>
+              <p>Wedding</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_8929-2 data-title=" Forever Begins"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item wedding reveal" data-category="wedding">
+          <img src="assets/images/IMG_9148.jpg" alt="Wedding Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Forever Begins</h3>
+              <p>Wedding</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/IMG_9148" data-title="Forever Begins"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+        <div class="gallery-item nature reveal" data-category="nature">
+          <img src="assets/images/gallery_nature_1.png" alt="Nature Macro Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Morning Dew</h3>
+              <p>Nature</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/gallery_nature_1.png" data-title="Morning Dew"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+
+
+
+        <div class="gallery-item architecture reveal" data-category="architecture">
+          <img src="assets/images/gallery_architecture_1.png" alt="Architecture Photography" loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>Urban Geometry</h3>
+              <p>Architecture</p>
+            </div>
+            <button class="gallery-zoom" data-img="assets/images/gallery_architecture_1.png" data-title="Urban Geometry"
+              aria-label="View full size">&#x2B0C;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#8250;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What I Offer</p>
+        <h2 class="section-title">Photography <em>Services</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" id="svc-portrait">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+            </svg>
+          </div>
+          <h3>Portrait Session</h3>
+          <p>Individual, keluarga, atau tim profesional. Kami hadirkan foto yang merepresentasikan kepribadian terbaik
+            Anda.</p>
+          <div class="service-price">Mulai dari <strong>Rp 500.000</strong></div>
+        </div>
+
+        <div class="service-card reveal featured" id="svc-wedding">
+          <div class="service-badge-popular">Most Popular</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </div>
+          <h3>Wedding Photography</h3>
+          <p>Dokumentasi pernikahan lengkap dari akad hingga resepsi, dengan editing profesional dan album premium.</p>
+          <div class="service-price">Mulai dari <strong>Rp 3.500.000</strong></div>
+        </div>
+
+        <div class="service-card reveal" id="svc-landscape">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 17l4-8 4 5 3-3 4 6H3z" />
+              <circle cx="17" cy="7" r="2" />
+            </svg>
+          </div>
+          <h3>Landscape & Travel</h3>
+          <p>Keindahan alam dan destinasi wisata diabadikan dengan teknik terbaik untuk menghasilkan karya yang memukau.
+          </p>
+          <div class="service-price">Mulai dari <strong>Rp 1.200.000</strong></div>
+        </div>
+
+        <div class="service-card reveal" id="svc-commercial">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </div>
+          <h3>Commercial & Brand</h3>
+          <p>Foto produk, editorial, dan kampanye brand yang dirancang untuk menarik perhatian dan meningkatkan
+            penjualan.</p>
+          <div class="service-price">Mulai dari <strong>Rp 2.000.000</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Testimonials</p>
+        <h2 class="section-title">What Clients <em>Say</em></h2>
+      </div>
+      <div class="testi-track-wrap">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Foto pernikahan kami luar biasa indah! naku.photography berhasil menangkap setiap momen berharga dengan
+              sempurna. Sangat direkomendasikan!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AR</div>
+              <div><strong>Andi & Rina</strong><span>Wedding Client</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Profesional, kreatif, dan sangat memahami kebutuhan klien. Hasil fotonya jauh melebihi ekspektasi kami
+              untuk campaign brand kami."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">DS</div>
+              <div><strong>Dian Susanti</strong><span>Commercial Client</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Portrait session-nya sangat menyenangkan dan hasilnya stunning! Saya tidak menyangka bisa terlihat
+              sebaik ini di foto. Terima kasih naku!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">MW</div>
+              <div><strong>Maya Wijaya</strong><span>Portrait Client</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Landscape photos yang diambil untuk project travel blog kami benar-benar memukau. Setiap detail
+              terabadikan dengan sempurna."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">BP</div>
+              <div><strong>Budi Prakoso</strong><span>Travel Blog Client</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-dots" id="testiDots">
+        <button class="testi-dot active" data-idx="0" aria-label="Testimonial 1"></button>
+        <button class="testi-dot" data-idx="1" aria-label="Testimonial 2"></button>
+        <button class="testi-dot" data-idx="2" aria-label="Testimonial 3"></button>
+        <button class="testi-dot" data-idx="3" aria-label="Testimonial 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Let's Talk</p>
+        <h2 class="section-title">Start Your <em>Project</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.79a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16z" />
+              </svg>
+            </div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <polyline points="2,4 12,13 22,4" />
+              </svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:hello@nakuphotography.com">hello@nakuphotography.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+              </svg>
+            </div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://instagram.com/naku.photography" target="_blank" rel="noopener">@naku.photography</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <h4>Location</h4>
+              <span>Jakarta, Indonesia</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contactService">Service Needed</label>
+            <select id="contactService" name="service">
+              <option value="">Select a service...</option>
+              <option value="portrait">Portrait Session</option>
+              <option value="wedding">Wedding Photography</option>
+              <option value="landscape">Landscape & Travel</option>
+              <option value="commercial">Commercial & Brand</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Tell me about your project..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="formSubmitBtn">Send Message</button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20,6 9,17 4,12" />
+            </svg>
+            Pesan berhasil dikirim! Saya akan segera menghubungi Anda.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">naku<span>.</span>photography</a>
+          <p>Capturing moments that last a lifetime. Based in Jakarta, available worldwide.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Navigation</h5>
+          <a href="#about">About</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h5>Follow Me</h5>
+          <a href="https://instagram.com/naku.photography" target="_blank" rel="noopener"
+            id="footer-instagram">Instagram</a>
+          <a href="#" target="_blank" rel="noopener" id="footer-behance">Behance</a>
+          <a href="#" target="_blank" rel="noopener" id="footer-vsco">VSCO</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 naku.photography. All rights reserved.</p>
+        <p>Made with <span class="heart">&#10084;</span> in Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
